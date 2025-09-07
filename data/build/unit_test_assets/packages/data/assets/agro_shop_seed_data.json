@@ -1,0 +1,152 @@
+{
+  "generated_at": "2025-08-30T16:51:49.850918Z",
+  "currency": "MDL",
+  "categories": [
+    {
+      "id": 1,
+      "slug": "seeds",
+      "name": "Semințe",
+      "description": "Semințe de legume, flori și ierburi."
+    },
+    {
+      "id": 2,
+      "slug": "fertilizers",
+      "name": "Îngrășăminte",
+      "description": "Îngrășăminte organice și minerale."
+    },
+    {
+      "id": 3,
+      "slug": "tools",
+      "name": "Unelte",
+      "description": "Unelte pentru grădinărit."
+    },
+    {
+      "id": 4,
+      "slug": "irrigation",
+      "name": "Irigare",
+      "description": "Accesorii de irigare și furtunuri."
+    }
+  ],
+  "products": [
+    {
+      "id": 101,
+      "category_id": 1,
+      "name": "Semințe de roșii 'Roma'",
+      "description": "Soi productiv, ideal pentru sosuri. Plic ~100 semințe.",
+      "image_url": "https://images.unsplash.com/photo-1506801310323-534be5e7c1f5",
+      "unit": "plic",
+      "price_per_unit": 18.5,
+      "quantity_available": 120
+    },
+    {
+      "id": 102,
+      "category_id": 1,
+      "name": "Semințe ardei gras 'California Wonder'",
+      "description": "Ardei cărnos, dulce. Plic ~80 semințe.",
+      "image_url": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10",
+      "unit": "plic",
+      "price_per_unit": 17.0,
+      "quantity_available": 95
+    },
+    {
+      "id": 103,
+      "category_id": 1,
+      "name": "Semințe busuioc 'Genovese'",
+      "description": "Aromă intensă, potrivit pentru pesto. Plic ~150 semințe.",
+      "image_url": "https://images.unsplash.com/photo-1566843972141-bd86b8672a9b",
+      "unit": "plic",
+      "price_per_unit": 12.0,
+      "quantity_available": 80
+    },
+    {
+      "id": 201,
+      "category_id": 2,
+      "name": "Îngrășământ universal NPK 15-15-15",
+      "description": "Granulat pentru legume și flori. Dozaj: 30-40g/mp.",
+      "image_url": "https://images.unsplash.com/photo-1584267385494-9fdd9a006a21",
+      "unit": "kg",
+      "price_per_unit": 9.9,
+      "quantity_available": 300
+    },
+    {
+      "id": 202,
+      "category_id": 2,
+      "name": "Compost organic Premium",
+      "description": "Îmbunătățește structura solului. Sac 20 kg.",
+      "image_url": "https://images.unsplash.com/photo-1610895974273-af36d6b8dbb8",
+      "unit": "kg",
+      "price_per_unit": 1.8,
+      "quantity_available": 1200
+    },
+    {
+      "id": 203,
+      "category_id": 2,
+      "name": "Îngrășământ lichid pentru tomate",
+      "description": "Stimulează fructificarea, cu microelemente.",
+      "image_url": "https://images.unsplash.com/photo-1615486364546-855b4198aeca",
+      "unit": "l",
+      "price_per_unit": 22.5,
+      "quantity_available": 60
+    },
+    {
+      "id": 301,
+      "category_id": 3,
+      "name": "Săpăligă ergonomică",
+      "description": "Lama din oțel, mâner antiderapant.",
+      "image_url": "https://images.unsplash.com/photo-1598033129878-9f10f5a3d2ce",
+      "unit": "buc",
+      "price_per_unit": 39.0,
+      "quantity_available": 40
+    },
+    {
+      "id": 302,
+      "category_id": 3,
+      "name": "Foarfecă de grădină (by-pass)",
+      "description": "Pentru tăieri precise până la 20 mm.",
+      "image_url": "https://images.unsplash.com/photo-1523345863763-93d2140e90b8",
+      "unit": "buc",
+      "price_per_unit": 69.0,
+      "quantity_available": 55
+    },
+    {
+      "id": 303,
+      "category_id": 3,
+      "name": "Mănuși grădinărit din nitril",
+      "description": "Rezistente și aderente, mărimi S-XL.",
+      "image_url": "https://images.unsplash.com/photo-1598986646518-2b8f04fbf62c",
+      "unit": "pereche",
+      "price_per_unit": 19.5,
+      "quantity_available": 150
+    },
+    {
+      "id": 401,
+      "category_id": 4,
+      "name": "Furtun irigare 1/2\"",
+      "description": "Rezistent UV, 5 straturi. Vândut la metru.",
+      "image_url": "https://images.unsplash.com/photo-1597000942446-62e3a11ce9c0",
+      "unit": "metru",
+      "price_per_unit": 3.2,
+      "quantity_available": 1000
+    },
+    {
+      "id": 402,
+      "category_id": 4,
+      "name": "Pistol stropire metalic",
+      "description": "Jet reglabil, conexiune rapidă.",
+      "image_url": "https://images.unsplash.com/photo-1615485737562-c0944d600b05",
+      "unit": "buc",
+      "price_per_unit": 49.0,
+      "quantity_available": 70
+    },
+    {
+      "id": 403,
+      "category_id": 4,
+      "name": "Bandă picurare 16 mm",
+      "description": "Debite 2 l/h, distanță emițătoare 20 cm. Vândut la metru.",
+      "image_url": "https://images.unsplash.com/photo-1524593219073-7c87b5ef70a2",
+      "unit": "metru",
+      "price_per_unit": 1.1,
+      "quantity_available": 3000
+    }
+  ]
+}
